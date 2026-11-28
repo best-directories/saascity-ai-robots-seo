@@ -1,0 +1,13 @@
+{
+  "plugin-data": {
+    "name": "AI Robots & SEO",
+    "description": "Manage AI crawler robots.txt directives (GPTBot, ClaudeBot, PerplexityBot, Google-Extended) and sitemap declarations for Bludit."
+  },
+  "gptbot-policy": "GPTBot (OpenAI)",
+  "claudebot-policy": "ClaudeBot (Anthropic)",
+  "perplexitybot-policy": "PerplexityBot (Perplexity)",
+  "google-extended-policy": "Google-Extended (Gemini)",
+  "sitemap-url": "Sitemap URL (optional, defaults to site sitemap.xml)",
+  "enable-meta-robots": "Output clean index/max-snippet meta robots tag in <head>",
+  "robots-preview": "Generated robots.txt preview"
+}

@@ -1,0 +1,10 @@
+{
+  "author": "SaaSCity",
+  "email": "support@saascity.io",
+  "website": "https://saascity.io",
+  "version": "1.0.0",
+  "releaseDate": "2026-11-27",
+  "license": "MIT",
+  "compatible": "3.15,3.16",
+  "notes": "Configure AI crawler directives for robots.txt and optional discovery metadata in Bludit."
+}
